@@ -1,0 +1,31 @@
+NEXORA AI — BUILD USING ONLY YOUR ANDROID PHONE
+
+This project includes a GitHub Actions workflow that can build a test APK in the cloud.
+You do not need a computer, but you do need a GitHub account and internet access.
+
+IMPORTANT: The Gradle project needs a Gradle wrapper to guarantee the exact Gradle version.
+If the cloud build reports that gradlew is missing, open the workflow build log and share
+the error here; I can adjust the project files.
+
+PHONE STEPS
+1. Download and extract NEXORA_AI_Android_Project.zip using your phone's Files app.
+2. In Chrome, open https://github.com and sign in or create an account.
+3. Create a new repository named nexora-ai-android. For a first test, choose Public
+   only if you are comfortable making the source code public; otherwise choose Private.
+4. On the repository page, use Add file > Upload files. Upload the CONTENTS of the
+   extracted NEXORA_AI_Android folder, including the .github folder. If the phone file
+   picker hides hidden folders, use the GitHub website's upload flow and ensure .github/
+   workflows/build-apk.yml is uploaded. The workflow file is essential.
+5. Commit the uploaded files to the main branch.
+6. Open the repository's Actions tab. Select "Build NEXORA AI APK" and tap
+   "Run workflow" if it has not started automatically.
+7. Wait for the workflow to finish successfully. Open its run and find Artifacts.
+8. Download "NEXORA-AI-debug-APK". It downloads as a ZIP. Extract it and tap the APK.
+9. If Android asks, allow your browser or Files app to install unknown apps for this
+   installation, then install. Only install APKs you built and trust.
+
+This is a debug APK for testing, not a Play Store release. A Play Store release requires
+a signed Android App Bundle (AAB), signing-key protection, and Play Console setup.
+
+The uploaded website's AI chat is currently a demo; real AI responses require a secure
+backend and API integration. Do not put secret API keys in the HTML or public repository.
